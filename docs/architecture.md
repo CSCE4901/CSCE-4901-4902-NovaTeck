@@ -20,7 +20,7 @@ flowchart LR
 - Only a complete successful run of an authoritative company board can retire
   that board's missing jobs. The five-minute MySQL-clock guard prevents a
   fresh job from being retired because of host clock differences.
-- Codex schedules a local sync at 6 AM and 6 PM. Its outcome is saved in
+- The production job sync runs on AWS EC2. Each run's outcome is saved in
   `Job_Sync_Runs` and is available at `GET /api/jobs/sync-status`.
 - Add companies by adding a public Lever or Greenhouse board configuration;
   each request is rate-limited per host. Do not add private, paid, or
