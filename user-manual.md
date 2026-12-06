@@ -29,9 +29,9 @@ Password reset requires a configured email service. Nova AI chat and full-descri
 
 ### Access for ordinary users
 
-NovaTeck is a web application. No browser extension or desktop installation is required to use an instance that is already running. This project does not yet have a public website address. For a local demonstration, the project operator must start the application first; users on that same computer then open [http://127.0.0.1:3000](http://127.0.0.1:3000).
+Open [novateck.duckdns.org](https://novateck.duckdns.org) in your browser. No browser extension or desktop installation is required. For a local demonstration, the project operator starts the application and opens [http://127.0.0.1:3000](http://127.0.0.1:3000) on the same computer.
 
-The local address works only on the computer running NovaTeck. To use the app from another device, ask the project team for an accessible deployment address.
+Use the hosted website to access NovaTeck from another device.
 
 ### Local setup for the project operator
 
@@ -81,7 +81,7 @@ The local address works only on the computer running NovaTeck. To use the app fr
 
 ## 4. Getting Started
 
-1. Open NovaTeck in your browser after the operator starts it.
+1. Open [novateck.duckdns.org](https://novateck.duckdns.org) in your browser.
 2. On the sign-in screen, select **Register Here**. Enter your full name, email address, password, and matching password confirmation. Your password must contain at least eight characters, including an uppercase letter, a lowercase letter, and a number.
 3. Select **Create Account**, then sign in as prompted. Returning users enter their email and password on the sign-in screen.
 4. Open **Profile**, add skills you can use confidently, and select **Save Changes**. Add your career interests and job preferences to make suggestions more relevant.
@@ -89,13 +89,13 @@ The local address works only on the computer running NovaTeck. To use the app fr
 6. Save a promising job with its bookmark control. Open **Dashboard** to find it later.
 7. Open **Skill Gap** to compare your saved skills with job requirements and decide what to learn next.
 
-Sign out when you finish on a shared device. Sessions expire after 24 hours, including remembered sessions; sign in again if the app asks you to.
+Sign out when you finish on a shared device. The app signs you out after 5 minutes of inactivity. Sign in again to continue.
 
-![NovaTeck sign-in screen](images/sign-in.jpg)
+![NovaTeck sign-in screen](images/sign-in-current.png)
 
 *Figure 1. Returning users enter their email and password.*
 
-![NovaTeck account registration](images/register.jpg)
+![NovaTeck account registration](images/register-current.png)
 
 *Figure 2. New users complete the registration form.*
 
@@ -115,11 +115,11 @@ The **Jobs** page lets you narrow the available listings and examine employer re
 
 Applying happens on the employer's website. Opening that website does not mean you have completed or submitted an application. If the posting is unavailable, look for another active listing.
 
-![Job search results with matched and missing skills](images/jobs-results.jpg)
+![Job search results with matched and missing skills](images/jobs-results-current.png)
 
 *Figure 3. Search results show separate matched and missing skills.*
 
-![Job detail and required skill comparison](images/job-detail.jpg)
+![Job detail and required skill comparison](images/job-detail-current.png)
 
 *Figure 4. Open a job to review its match and employer application link.*
 
@@ -184,7 +184,7 @@ In Profile, selecting a resume in the upload area saves and scans it automatical
 
 *Figure 9. Upload or replace a PDF or DOCX resume in Profile.*
 
-![Saved resume and detected skills](images/resume-detection.jpg)
+![Saved resume and detected skills](images/resume-detection-current.png)
 
 *Figure 10. Review detected skills and use Preview or Scan Resume for Skills.*
 
@@ -205,11 +205,11 @@ The extractor reads the full job description and separates required skills from 
 
 Job cards use your saved resume when available and otherwise use profile skills. Their percentages can differ from the market comparison. Skill scores measure extracted skills rather than every job qualification, years of experience, or likelihood of being hired. A listing with fewer than three extracted requirements has too little information for a reliable overall fit score. Missing salary data appears as unavailable.
 
-![Market skill match and next milestone](images/skill-gap-market.jpg)
+![Market skill match and next milestone](images/skill-gap-market-current.png)
 
 *Figure 11. Review the category match, next milestone, and suggested learning focus.*
 
-![Missing skills and employer demand](images/skill-gap-missing.jpg)
+![Missing skills and employer demand](images/skill-gap-missing-current.png)
 
 *Figure 12. Review missing skills and how many jobs request each one.*
 
@@ -226,7 +226,7 @@ Nova AI can help you plan learning, practice interview questions, and improve re
 
 Messages are sent to Google Gemini. Your profile and resume are not attached automatically. Avoid entering passwords or sensitive information. Chat history clears on reload or logout. If the service is not configured, use the other application features and ask the operator about availability.
 
-![Nova AI chat welcome screen](images/nova-start.jpg)
+![Nova AI chat welcome screen](images/nova-start-current.png)
 
 *Figure 13. Open Nova to choose a suggested career question.*
 
@@ -245,7 +245,7 @@ Messages are sent to Google Gemini. Your profile and resume are not attached aut
 
 Requests go to the application's support inbox. You must be signed in to submit or view them; submission does not send an email.
 
-![Contact Support request form](images/support-form.jpg)
+![Contact Support request form](images/support-form-current.png)
 
 *Figure 15. Enter a subject and message, then select Send Request.*
 
@@ -265,11 +265,11 @@ This feature applies only to designated administrators. Students do not need adm
 
 **Example:** Approve a valid technology skill after checking its name. Reject an item that is not a skill. Catalog approval does not automatically add the skill to a student's profile or change that student's profile match.
 
-![Administrator statistics](images/admin-statistics.jpg)
+![Administrator statistics](images/admin-statistics-current.png)
 
 *Figure 17. Admin statistics summarize stored jobs, users, crawler runs, and database health. Counts change as the data changes.*
 
-![Administrator flagged skill review queue](images/admin-skill-review.jpg)
+![Administrator flagged skill review queue](images/admin-skill-review-current.png)
 
 *Figure 18. The skill review queue displays pending submissions, or an empty-state message.*
 
@@ -293,7 +293,7 @@ This feature applies only to designated administrators. Students do not need adm
 
 - **In-app support:** Select **Contact Support** in the footer or Profile. Use **My Support Requests** to view replies.
 - **Project repository:** [CSCE 4901–4902 NovaTeck](https://github.com/CSCE4901/CSCE-4901-4902-NovaTeck).
-- **Website:** A public URL is not available yet. The local demonstration address is [http://127.0.0.1:3000](http://127.0.0.1:3000) on the host computer.
+- **Website:** [novateck.duckdns.org](https://novateck.duckdns.org). The local demonstration address is [http://127.0.0.1:3000](http://127.0.0.1:3000) on the host computer.
 - **Support email:** [novateck.support@gmail.com](mailto:novateck.support@gmail.com)
 - **If you cannot sign in:** Email novateck.support@gmail.com, since in-app support requires you to be signed in.
 
@@ -302,7 +302,7 @@ Include your request number, browser, affected feature, exact error, and steps t
 ## 8. Frequently Asked Questions
 
 **Do I need to install NovaTeck on my own device?**  
-No installation is needed to use a running web instance. Because there is no public deployment yet, the local demonstration requires the operator to set it up first.
+No installation is needed to use the hosted app. For a local demonstration, the project operator sets up and starts the application.
 
 **Does scanning a resume automatically update my profile?**  
 No. It saves and scans the resume, then lets you choose which detected skills to add. Job-specific matches can use the saved resume, while the market comparison uses your profile skills.
